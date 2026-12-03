@@ -13154,65 +13154,181 @@ proxy:socks:http,2026-12-01,15,9
 proxy:socks:none,2026-12-01,17,9
 proxy:socks:tls,2026-12-01,8,4
 smtp:inbound,2026-12-01,44,16
-auth:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-02,3,0
+auth:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-02,6,3
+auth:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-02,2,1
 auth:ssh:14b2ddda386a4d1006108ccd231b42fc,2026-12-02,1,0
+auth:ssh:19532158b559096b89b1a5f7d17175b2,2026-12-02,1,1
 auth:ssh:1f2f2f9b0a736952f743e5490c64c98a,2026-12-02,3,0
-auth:ssh:3356ae6145fa86124298066e281ea2d9,2026-12-02,3,0
+auth:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-02,1,0
+auth:ssh:3356ae6145fa86124298066e281ea2d9,2026-12-02,9,0
 auth:ssh:713bd9cc935561939c02dad25af2d3de,2026-12-02,1,0
-auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-02,7,0
-auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-02,420,0
+auth:ssh:742ee33575d0ff88acd63dcc5529bb46,2026-12-02,1,1
+auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-02,13,0
+auth:ssh:a289c065bf37397b69226bd770e33124,2026-12-02,1,0
+auth:ssh:a591c4ddccc960a2da8099958270fc92,2026-12-02,1,0
+auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-02,1139,0
 auth:ssh:f45fb203c31069bb280067b71ed92ccb,2026-12-02,1,1
 auth:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-02,2,2
-auth:telnet:unknown,2026-12-02,25,10
-cmd:05f774cf208c2824,2026-12-02,6,2
-cmd:0676ca1b9127e87e,2026-12-02,11,10
+auth:telnet:unknown,2026-12-02,44,15
+cmd:05f774cf208c2824,2026-12-02,15,5
+cmd:0676ca1b9127e87e,2026-12-02,15,14
 cmd:069b000e99aec741,2026-12-02,1,1
+cmd:0c7bbec4807cf07f,2026-12-02,11,1
 cmd:0eea9ca9f3fbc418,2026-12-02,6,0
-cmd:0fa0222d41804456,2026-12-02,7,1
-cmd:61912bcbd56c9b64,2026-12-02,2,0
-cmd:663d6789bf3ba4e2,2026-12-02,1,0
-cmd:84f53b5af52ca45f,2026-12-02,125,0
+cmd:0fa0222d41804456,2026-12-02,9,3
+cmd:20228edcce195299,2026-12-02,6,6
+cmd:292c2801111c451d,2026-12-02,1,1
+cmd:2db2a8c927ed2fc4,2026-12-02,1,1
+cmd:4ce08b5a07f0d3f1,2026-12-02,1,1
+cmd:61912bcbd56c9b64,2026-12-02,3,1
+cmd:6585c82dcafbddb5,2026-12-02,1,1
+cmd:663d6789bf3ba4e2,2026-12-02,2,1
+cmd:6873a7c3ef7ff4f2,2026-12-02,2,1
+cmd:6fa4c8ac58e7a1d9,2026-12-02,1,1
+cmd:7ab552f01de999cb,2026-12-02,750,2
+cmd:817545f3bca5d0bd,2026-12-02,1,1
+cmd:84f53b5af52ca45f,2026-12-02,346,0
 cmd:876deb10d4cf5b5c,2026-12-02,34,0
 cmd:93788fe55244b388,2026-12-02,1,1
-cmd:96611393ff07da35,2026-12-02,1,0
+cmd:96611393ff07da35,2026-12-02,3,0
+cmd:9754bb025d746115,2026-12-02,1,1
+cmd:9b8c7260cdcbc0ee,2026-12-02,1,1
+cmd:9c6903fe7ee06ba9,2026-12-02,1,1
+cmd:b5bea41b6c623f7c,2026-12-02,1,1
+cmd:c0d08d78b1d8e752,2026-12-02,20,1
 cmd:c315ef4198396ec2,2026-12-02,1,1
 cmd:c76aab0263b58221,2026-12-02,1,0
-cmd:ed7cfce543c260a7,2026-12-02,6,2
-http:backup-hunt,2026-12-02,2,0
-http:container-api,2026-12-02,8,0
-http:debug-pages,2026-12-02,16,0
-http:exchange,2026-12-02,5,0
+cmd:e2889d3ba077785c,2026-12-02,1,1
+cmd:ed7cfce543c260a7,2026-12-02,15,5
+cmd:fc2828103c612c2b,2026-12-02,1,1
+http:backup-hunt,2026-12-02,4,2
+http:container-api,2026-12-02,45,12
+http:debug-pages,2026-12-02,120,14
+http:exchange,2026-12-02,23,10
 http:geoserver,2026-12-02,2,1
-http:secrets-harvest,2026-12-02,62,3
-http:wordpress,2026-12-02,442,2
-port:1433:mssql,2026-12-02,101,16
-port:2375:docker,2026-12-02,101,18
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-02,1,1
-port:2375:docker:image pull,2026-12-02,1,0
-port:2375:docker:miner container,2026-12-02,1,0
-port:3306:mysql,2026-12-02,204,9
-port:5555:adb,2026-12-02,524,9
-port:5555:adb:adb shell command,2026-12-02,362,0
-port:5900:vnc,2026-12-02,33996,32
-port:6379:redis,2026-12-02,526,26
+http:iot-rce,2026-12-02,6,3
+http:secrets-harvest,2026-12-02,214,22
+http:wordpress,2026-12-02,455,6
+mcp:<GET>,2026-12-02,6,1
+mcp:<connect>,2026-12-02,4,2
+mcp:initialize,2026-12-02,9,2
+mcp:notifications/initialized,2026-12-02,5,3
+mcp:prompts/list,2026-12-02,2,2
+mcp:resources/list,2026-12-02,2,1
+mcp:tools/list,2026-12-02,5,2
+port:1433:mssql,2026-12-02,288,48
+port:2375:docker,2026-12-02,258,58
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-02,2,2
+port:2375:docker:image pull,2026-12-02,2,0
+port:2375:docker:miner container,2026-12-02,2,0
+port:3306:mysql,2026-12-02,575,20
+port:5555:adb,2026-12-02,1079,16
+port:5555:adb:adb shell command,2026-12-02,623,2
+port:5900:vnc,2026-12-02,92841,72
+port:6379:redis,2026-12-02,1329,44
+port:6379:redis:command via loaded module,2026-12-02,1,0
+port:6379:redis:cron write via CONFIG SET,2026-12-02,8,2
 port:6379:redis:lua eval,2026-12-02,1,1
-port:6379:redis:module load,2026-12-02,50,0
-port:9200:elasticsearch,2026-12-02,88,11
+port:6379:redis:module load,2026-12-02,134,0
+port:6379:redis:rogue master replication,2026-12-02,1,1
+port:9200:elasticsearch,2026-12-02,160,35
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-02,2,2
+probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-02,1,0
 probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-02,3,0
-probe:ssh:GET / HTTP/1.1,2026-12-02,2,1
+probe:ssh:GET / HTTP/1.1,2026-12-02,3,2
+probe:ssh:MGLNDD_<sensor-ip>_22,2026-12-02,1,1
 probe:ssh:SSH-1.5-Nmap-SSH1-Hostkey,2026-12-02,1,1
+probe:ssh:SSH-1.5-Server,2026-12-02,1,1
+probe:ssh:SSH-2.0-libssh2_1.11.1,2026-12-02,1,0
+probe:ssh:SSH-2.0-libssh_0.11.1,2026-12-02,1,0
+probe:ssh:SSH-2.0-libssh_0.7.4,2026-12-02,1,1
+probe:ssh:\x16\x03\x01\x00\xee\x01\x00\x00,2026-12-02,1,1
+probe:ssh:\x16\x03\x03\x02c\x01\x00\x02_\x,2026-12-02,1,1
 probe:ssh:b4b8ae3d7241d2c1dc54b4df7e8c19d1,2026-12-02,1,1
-probe:ssh:none,2026-12-02,9,4
-probe:telnet:none,2026-12-02,99,21
-proxy:check,2026-12-02,3,1
-proxy:cowrie:http,2026-12-02,1,0
-proxy:cowrie:raw,2026-12-02,3,0
-proxy:cowrie:tls,2026-12-02,432,0
-proxy:httpproxy:none,2026-12-02,7,4
-proxy:httpproxy:tls,2026-12-02,1,1
-proxy:scan,2026-12-02,11,4
-proxy:socks:none,2026-12-02,2,0
+probe:ssh:bc3aee897af7d3feb9fc37b89c7d15c9,2026-12-02,1,0
+probe:ssh:e37f354a101aff5871ba233aa82b84ec,2026-12-02,2,1
+probe:ssh:e54ef3ec27fe1fea7ab64d3fa05359fd,2026-12-02,1,1
+probe:ssh:none,2026-12-02,24,13
+probe:telnet:none,2026-12-02,248,50
+proxy:check,2026-12-02,5,1
+proxy:cowrie:http,2026-12-02,2,1
+proxy:cowrie:raw,2026-12-02,9,0
+proxy:cowrie:tls,2026-12-02,1158,0
+proxy:httpproxy:none,2026-12-02,12,6
+proxy:httpproxy:tls,2026-12-02,4,3
+proxy:scan,2026-12-02,19,6
+proxy:socks:http,2026-12-02,2,2
+proxy:socks:none,2026-12-02,12,4
 proxy:socks:raw,2026-12-02,2,1
-proxy:socks:tls,2026-12-02,2,0
-smtp:inbound,2026-12-02,19,6
+proxy:socks:tls,2026-12-02,8,2
+smtp:inbound,2026-12-02,39,18
+auth:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-03,4,1
+auth:ssh:1f2f2f9b0a736952f743e5490c64c98a,2026-12-03,4,0
+auth:ssh:3356ae6145fa86124298066e281ea2d9,2026-12-03,12,0
+auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-03,9,0
+auth:ssh:a289c065bf37397b69226bd770e33124,2026-12-03,2,0
+auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-03,420,0
+auth:ssh:dde267e50f82fcc16a7e1e7b59b8af71,2026-12-03,1,1
+auth:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-03,1,1
+auth:ssh:family-345gs,2026-12-03,1,1
+auth:telnet:unknown,2026-12-03,11,5
+cmd:05f774cf208c2824,2026-12-03,7,2
+cmd:0676ca1b9127e87e,2026-12-03,19,16
+cmd:0d2dc798d4ab32c2,2026-12-03,1,1
+cmd:0fa0222d41804456,2026-12-03,3,1
+cmd:101e94f6c12f7092,2026-12-03,1,1
+cmd:20228edcce195299,2026-12-03,4,4
+cmd:2f52e6b350deef4a,2026-12-03,2,1
+cmd:61912bcbd56c9b64,2026-12-03,1,0
+cmd:65bd390afd9a4aad,2026-12-03,1,1
+cmd:663d6789bf3ba4e2,2026-12-03,1,1
+cmd:77408d4bbfd1db20,2026-12-03,1,1
+cmd:84f53b5af52ca45f,2026-12-03,125,0
+cmd:93788fe55244b388,2026-12-03,2,2
+cmd:96611393ff07da35,2026-12-03,2,0
+cmd:b142980c5f6ceded,2026-12-03,1,1
+cmd:c315ef4198396ec2,2026-12-03,1,0
+cmd:e9a40bea1aedfbcb,2026-12-03,1,1
+cmd:ed7cfce543c260a7,2026-12-03,7,2
+cmd:fb29f86ad7e39756,2026-12-03,1,0
+http:container-api,2026-12-03,4,0
+http:debug-pages,2026-12-03,24,1
+http:exchange,2026-12-03,3,0
+http:geoserver,2026-12-03,2,1
+http:iot-rce,2026-12-03,3,3
+http:secrets-harvest,2026-12-03,21,3
+http:wordpress,2026-12-03,7,1
+mcp:<GET>,2026-12-03,3,0
+mcp:initialize,2026-12-03,3,0
+mcp:notifications/initialized,2026-12-03,1,0
+mcp:prompts/list,2026-12-03,1,0
+mcp:resources/list,2026-12-03,1,1
+mcp:tools/list,2026-12-03,1,1
+port:1433:mssql,2026-12-03,76,10
+port:2375:docker,2026-12-03,96,20
+port:2375:docker:exec into container,2026-12-03,2,1
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-03,7,3
+port:2375:docker:image pull,2026-12-03,6,4
+port:3306:mysql,2026-12-03,198,6
+port:5555:adb,2026-12-03,295,7
+port:5555:adb:adb shell command,2026-12-03,136,1
+port:5900:vnc,2026-12-03,34814,32
+port:6379:redis,2026-12-03,423,3
+port:6379:redis:module load,2026-12-03,49,0
+port:9200:elasticsearch,2026-12-03,43,11
+probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-03,2,0
+probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-03,2,0
+probe:ssh:617d9804182e707f1a7ee0a3c3b402b4,2026-12-03,1,1
+probe:ssh:SSH-2.0-libssh_0.9.6,2026-12-03,1,1
+probe:ssh:e788c657d1a22971d5026526ffd2e918,2026-12-03,2,1
+probe:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-03,2,1
+probe:ssh:none,2026-12-03,17,12
+probe:telnet:none,2026-12-03,79,21
+proxy:cowrie:raw,2026-12-03,12,0
+proxy:cowrie:tls,2026-12-03,439,0
+proxy:httpproxy:none,2026-12-03,4,2
+proxy:httpproxy:tls,2026-12-03,38,0
+proxy:scan,2026-12-03,15,3
+proxy:socks:http,2026-12-03,6,1
+proxy:socks:none,2026-12-03,15,6
+smtp:inbound,2026-12-03,15,5
