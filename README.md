@@ -5,18 +5,18 @@ United States: SSH and Telnet sessions with every login attempt and command, mal
 exploit requests, and the attack campaigns they group into. It's rebuilt nightly from the raw logs
 and released under CC-BY-4.0.
 
-Current contents (2026-08-10 to 2026-12-02, UTC):
+Current contents (2026-08-10 to 2026-12-03, UTC):
 
 | | |
 |---|---|
-| SSH/Telnet sessions | 500,808 (368,061 honeyfleet, 132,747 Cowrie) |
-| login attempts | 477,128 |
-| commands typed | 671,150 |
-| files dropped (hashes) | 16,993 |
-| web requests | 136,121 |
-| IPs that hit the Cowrie and web sensors (since 2026-08-09) | 6,978 |
-| campaigns | 6,279 |
-| malware samples triaged | 377 |
+| SSH/Telnet sessions | 508,602 (373,083 honeyfleet, 135,519 Cowrie) |
+| login attempts | 484,507 |
+| commands typed | 676,552 |
+| files dropped (hashes) | 17,088 |
+| web requests | 138,287 |
+| IPs that hit the Cowrie and web sensors (since 2026-08-09) | 6,954 |
+| campaigns | 6,424 |
+| malware samples triaged | 395 |
 
 ## Sensors
 
