@@ -1,17 +1,17 @@
 {
  "attacker_ips": 6954,
  "campaigns": 6424,
- "commands": 676552,
- "downloads": 17088,
+ "commands": 683808,
+ "downloads": 17239,
  "dropped_private_sessions": 487,
  "first_day": "2026-08-10",
  "iocs": 12,
- "last_day": "2026-12-03",
- "logins": 484507,
+ "last_day": "2026-12-04",
+ "logins": 491964,
  "malware_samples": 395,
  "scanner_ips_labelled": 1406,
- "sessions": 508602,
- "sessions_cowrie": 135519,
- "sessions_honeyfleet": 373083,
- "web_requests": 138287
+ "sessions": 516501,
+ "sessions_cowrie": 137748,
+ "sessions_honeyfleet": 378753,
+ "web_requests": 142025
 }
