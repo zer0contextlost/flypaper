@@ -12893,17 +12893,17 @@ mcp:notifications/initialized,2026-11-30,18,2
 mcp:prompts/list,2026-11-30,6,1
 mcp:resources/list,2026-11-30,6,1
 mcp:tools/list,2026-11-30,18,1
-port:1433:mssql,2026-11-30,164,25
-port:2375:docker,2026-11-30,174,45
-port:3306:mysql,2026-11-30,552,17
-port:5555:adb,2026-11-30,223,17
-port:5555:adb:adb file upload,2026-11-30,2,1
-port:5555:adb:adb shell command,2026-11-30,45,4
-port:5555:adb:miner via adb shell,2026-11-30,1,1
-port:5900:vnc,2026-11-30,89556,130
-port:6379:redis,2026-11-30,1059,42
-port:6379:redis:module load,2026-11-30,109,0
-port:9200:elasticsearch,2026-11-30,277,26
+port:1433:mssql,2026-11-30,309,25
+port:2375:docker,2026-11-30,346,45
+port:3306:mysql,2026-11-30,1104,17
+port:5555:adb,2026-11-30,430,17
+port:5555:adb:adb file upload,2026-11-30,3,1
+port:5555:adb:adb shell command,2026-11-30,84,4
+port:5555:adb:miner via adb shell,2026-11-30,2,1
+port:5900:vnc,2026-11-30,169189,130
+port:6379:redis,2026-11-30,2070,42
+port:6379:redis:module load,2026-11-30,214,0
+port:9200:elasticsearch,2026-11-30,477,26
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-11-30,28,16
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-11-30,5,1
 probe:ssh:0a07365cc01fa9fc82608ba4019af499,2026-11-30,2,1
@@ -13079,24 +13079,24 @@ mcp:notifications/initialized,2026-12-01,18,1
 mcp:prompts/list,2026-12-01,6,2
 mcp:resources/list,2026-12-01,6,1
 mcp:tools/list,2026-12-01,18,2
-port:1433:mssql,2026-12-01,2322,29
-port:2375:docker,2026-12-01,335,45
-port:2375:docker:container create,2026-12-01,1,1
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-01,10,4
-port:2375:docker:image pull,2026-12-01,5,3
-port:2375:docker:miner container,2026-12-01,2,1
-port:3306:mysql,2026-12-01,542,23
-port:5555:adb,2026-12-01,683,19
-port:5555:adb:adb file upload,2026-12-01,2,2
-port:5555:adb:adb shell command,2026-12-01,481,5
-port:5900:vnc,2026-12-01,92710,107
-port:6379:redis,2026-12-01,1495,29
-port:6379:redis:command via loaded module,2026-12-01,17,1
-port:6379:redis:cron write via CONFIG SET,2026-12-01,1,1
-port:6379:redis:lua eval,2026-12-01,3,1
-port:6379:redis:module load,2026-12-01,154,1
-port:6379:redis:rogue master replication,2026-12-01,3,1
-port:9200:elasticsearch,2026-12-01,195,23
+port:1433:mssql,2026-12-01,4644,29
+port:2375:docker,2026-12-01,670,45
+port:2375:docker:container create,2026-12-01,2,1
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-01,20,4
+port:2375:docker:image pull,2026-12-01,10,3
+port:2375:docker:miner container,2026-12-01,4,1
+port:3306:mysql,2026-12-01,1084,23
+port:5555:adb,2026-12-01,1366,19
+port:5555:adb:adb file upload,2026-12-01,4,2
+port:5555:adb:adb shell command,2026-12-01,962,5
+port:5900:vnc,2026-12-01,185420,107
+port:6379:redis,2026-12-01,2990,29
+port:6379:redis:command via loaded module,2026-12-01,34,1
+port:6379:redis:cron write via CONFIG SET,2026-12-01,2,1
+port:6379:redis:lua eval,2026-12-01,6,1
+port:6379:redis:module load,2026-12-01,308,1
+port:6379:redis:rogue master replication,2026-12-01,6,1
+port:9200:elasticsearch,2026-12-01,390,23
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-01,8,2
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-01,4,1
 probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-01,1,1
@@ -13272,22 +13272,22 @@ mcp:notifications/initialized,2026-12-02,15,3
 mcp:prompts/list,2026-12-02,6,2
 mcp:resources/list,2026-12-02,6,1
 mcp:tools/list,2026-12-02,15,2
-port:1433:mssql,2026-12-02,288,48
-port:2375:docker,2026-12-02,258,58
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-02,2,2
-port:2375:docker:image pull,2026-12-02,2,0
-port:2375:docker:miner container,2026-12-02,2,0
-port:3306:mysql,2026-12-02,575,20
-port:5555:adb,2026-12-02,1079,16
-port:5555:adb:adb shell command,2026-12-02,623,2
-port:5900:vnc,2026-12-02,92841,72
-port:6379:redis,2026-12-02,1329,44
-port:6379:redis:command via loaded module,2026-12-02,1,0
-port:6379:redis:cron write via CONFIG SET,2026-12-02,8,2
-port:6379:redis:lua eval,2026-12-02,1,1
-port:6379:redis:module load,2026-12-02,134,0
-port:6379:redis:rogue master replication,2026-12-02,1,1
-port:9200:elasticsearch,2026-12-02,160,35
+port:1433:mssql,2026-12-02,576,48
+port:2375:docker,2026-12-02,516,58
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-02,4,2
+port:2375:docker:image pull,2026-12-02,4,0
+port:2375:docker:miner container,2026-12-02,4,0
+port:3306:mysql,2026-12-02,1150,20
+port:5555:adb,2026-12-02,2158,16
+port:5555:adb:adb shell command,2026-12-02,1246,2
+port:5900:vnc,2026-12-02,185682,72
+port:6379:redis,2026-12-02,2658,44
+port:6379:redis:command via loaded module,2026-12-02,2,0
+port:6379:redis:cron write via CONFIG SET,2026-12-02,16,2
+port:6379:redis:lua eval,2026-12-02,2,1
+port:6379:redis:module load,2026-12-02,268,0
+port:6379:redis:rogue master replication,2026-12-02,2,1
+port:9200:elasticsearch,2026-12-02,320,35
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-02,3,3
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-02,7,1
 probe:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-02,1,0
@@ -13511,21 +13511,21 @@ mcp:notifications/initialized,2026-12-03,12,1
 mcp:prompts/list,2026-12-03,6,1
 mcp:resources/list,2026-12-03,6,1
 mcp:tools/list,2026-12-03,12,2
-port:1433:mssql,2026-12-03,202,27
-port:2375:docker,2026-12-03,285,32
-port:2375:docker:container create,2026-12-03,6,2
-port:2375:docker:exec into container,2026-12-03,4,2
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-03,10,5
-port:2375:docker:image pull,2026-12-03,14,6
-port:3306:mysql,2026-12-03,460,17
-port:5555:adb,2026-12-03,875,15
-port:5555:adb:adb file upload,2026-12-03,1,1
-port:5555:adb:adb shell command,2026-12-03,407,2
-port:5900:vnc,2026-12-03,90790,95
-port:6379:redis,2026-12-03,1501,24
-port:6379:redis:cron write via CONFIG SET,2026-12-03,7,2
-port:6379:redis:module load,2026-12-03,142,0
-port:9200:elasticsearch,2026-12-03,230,32
+port:1433:mssql,2026-12-03,404,27
+port:2375:docker,2026-12-03,570,32
+port:2375:docker:container create,2026-12-03,12,2
+port:2375:docker:exec into container,2026-12-03,8,2
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-03,20,5
+port:2375:docker:image pull,2026-12-03,28,6
+port:3306:mysql,2026-12-03,920,17
+port:5555:adb,2026-12-03,1750,15
+port:5555:adb:adb file upload,2026-12-03,2,1
+port:5555:adb:adb shell command,2026-12-03,814,2
+port:5900:vnc,2026-12-03,181580,95
+port:6379:redis,2026-12-03,3002,24
+port:6379:redis:cron write via CONFIG SET,2026-12-03,14,2
+port:6379:redis:module load,2026-12-03,284,0
+port:9200:elasticsearch,2026-12-03,460,32
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-03,10,7
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-03,12,3
 probe:ssh:2aec6b44b06bec95d73f66b5d30cb69a,2026-12-03,1,0
@@ -13770,19 +13770,19 @@ mcp:notifications/initialized,2026-12-04,12,3
 mcp:prompts/list,2026-12-04,4,1
 mcp:resources/list,2026-12-04,4,1
 mcp:tools/list,2026-12-04,12,2
-port:1433:mssql,2026-12-04,1661,64
-port:2375:docker,2026-12-04,397,54
-port:2375:docker:container create,2026-12-04,10,3
-port:2375:docker:image pull,2026-12-04,1,1
-port:3306:mysql,2026-12-04,910,33
-port:5555:adb,2026-12-04,799,31
-port:5555:adb:adb file upload,2026-12-04,1,1
-port:5555:adb:adb shell command,2026-12-04,346,6
-port:5900:vnc,2026-12-04,87747,98
-port:6379:redis,2026-12-04,1582,22
-port:6379:redis:cron write via CONFIG SET,2026-12-04,5,1
-port:6379:redis:module load,2026-12-04,141,2
-port:9200:elasticsearch,2026-12-04,247,22
+port:1433:mssql,2026-12-04,3322,64
+port:2375:docker,2026-12-04,794,54
+port:2375:docker:container create,2026-12-04,20,3
+port:2375:docker:image pull,2026-12-04,2,1
+port:3306:mysql,2026-12-04,1820,33
+port:5555:adb,2026-12-04,1598,31
+port:5555:adb:adb file upload,2026-12-04,2,1
+port:5555:adb:adb shell command,2026-12-04,692,6
+port:5900:vnc,2026-12-04,175494,98
+port:6379:redis,2026-12-04,3164,22
+port:6379:redis:cron write via CONFIG SET,2026-12-04,10,1
+port:6379:redis:module load,2026-12-04,282,2
+port:9200:elasticsearch,2026-12-04,494,22
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-04,2,1
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-04,6,1
 probe:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-04,1,1
@@ -14011,18 +14011,18 @@ mcp:notifications/initialized,2026-12-05,4,2
 mcp:prompts/list,2026-12-05,2,2
 mcp:resources/list,2026-12-05,2,1
 mcp:tools/list,2026-12-05,4,2
-port:1433:mssql,2026-12-05,1711,32
-port:2375:docker,2026-12-05,121,15
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-05,2,0
-port:3306:mysql,2026-12-05,719,21
-port:5555:adb,2026-12-05,835,11
-port:5555:adb:adb file upload,2026-12-05,1,1
-port:5555:adb:adb shell command,2026-12-05,374,2
-port:5900:vnc,2026-12-05,40955,107
-port:6379:redis,2026-12-05,1244,18
-port:6379:redis:cron write via CONFIG SET,2026-12-05,4,1
-port:6379:redis:module load,2026-12-05,118,0
-port:9200:elasticsearch,2026-12-05,89,31
+port:1433:mssql,2026-12-05,3422,32
+port:2375:docker,2026-12-05,242,15
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-05,4,0
+port:3306:mysql,2026-12-05,1438,21
+port:5555:adb,2026-12-05,1670,11
+port:5555:adb:adb file upload,2026-12-05,2,1
+port:5555:adb:adb shell command,2026-12-05,748,2
+port:5900:vnc,2026-12-05,81910,107
+port:6379:redis,2026-12-05,2488,18
+port:6379:redis:cron write via CONFIG SET,2026-12-05,8,1
+port:6379:redis:module load,2026-12-05,236,0
+port:9200:elasticsearch,2026-12-05,178,31
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-05,12,2
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-05,2,2
 probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-05,2,2
@@ -14322,21 +14322,21 @@ mcp:notifications/initialized,2026-12-06,4,1
 mcp:prompts/list,2026-12-06,2,2
 mcp:resources/list,2026-12-06,2,1
 mcp:tools/list,2026-12-06,4,1
-port:1433:mssql,2026-12-06,287,22
-port:2375:docker,2026-12-06,240,25
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-06,1,1
-port:2375:docker:image pull,2026-12-06,1,0
-port:2375:docker:miner container,2026-12-06,1,0
-port:3306:mysql,2026-12-06,480,25
-port:5555:adb,2026-12-06,960,40
-port:5555:adb:adb file upload,2026-12-06,1,1
-port:5555:adb:adb shell command,2026-12-06,415,4
-port:5900:vnc,2026-12-06,53993,77
-port:6379:redis,2026-12-06,1427,22
-port:6379:redis:cron write via CONFIG SET,2026-12-06,2,0
-port:6379:redis:lua eval,2026-12-06,1,1
-port:6379:redis:module load,2026-12-06,150,2
-port:9200:elasticsearch,2026-12-06,154,40
+port:1433:mssql,2026-12-06,574,22
+port:2375:docker,2026-12-06,480,25
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-06,2,1
+port:2375:docker:image pull,2026-12-06,2,0
+port:2375:docker:miner container,2026-12-06,2,0
+port:3306:mysql,2026-12-06,960,25
+port:5555:adb,2026-12-06,1920,40
+port:5555:adb:adb file upload,2026-12-06,2,1
+port:5555:adb:adb shell command,2026-12-06,830,4
+port:5900:vnc,2026-12-06,107986,77
+port:6379:redis,2026-12-06,2854,22
+port:6379:redis:cron write via CONFIG SET,2026-12-06,4,0
+port:6379:redis:lua eval,2026-12-06,2,1
+port:6379:redis:module load,2026-12-06,300,2
+port:9200:elasticsearch,2026-12-06,308,40
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-06,3,1
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-06,7,2
 probe:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-06,1,0
@@ -14690,19 +14690,19 @@ mcp:notifications/initialized,2026-12-07,4,1
 mcp:prompts/list,2026-12-07,2,2
 mcp:resources/list,2026-12-07,2,2
 mcp:tools/list,2026-12-07,4,2
-port:1433:mssql,2026-12-07,216,35
-port:2375:docker,2026-12-07,254,17
-port:2375:docker:container create,2026-12-07,7,4
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-07,5,2
-port:2375:docker:image pull,2026-12-07,7,2
-port:3306:mysql,2026-12-07,703,18
-port:5555:adb,2026-12-07,240,26
-port:5555:adb:adb file upload,2026-12-07,1,1
-port:5555:adb:adb shell command,2026-12-07,79,1
-port:5900:vnc,2026-12-07,90611,63
-port:6379:redis,2026-12-07,1383,18
-port:6379:redis:module load,2026-12-07,155,1
-port:9200:elasticsearch,2026-12-07,88,26
+port:1433:mssql,2026-12-07,432,35
+port:2375:docker,2026-12-07,508,17
+port:2375:docker:container create,2026-12-07,14,4
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-07,10,2
+port:2375:docker:image pull,2026-12-07,14,2
+port:3306:mysql,2026-12-07,1406,18
+port:5555:adb,2026-12-07,480,26
+port:5555:adb:adb file upload,2026-12-07,2,1
+port:5555:adb:adb shell command,2026-12-07,158,1
+port:5900:vnc,2026-12-07,181222,63
+port:6379:redis,2026-12-07,2766,18
+port:6379:redis:module load,2026-12-07,310,1
+port:9200:elasticsearch,2026-12-07,176,26
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-07,7,1
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-07,6,2
 probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-07,16,8
@@ -14910,19 +14910,19 @@ mcp:notifications/initialized,2026-12-08,4,3
 mcp:prompts/list,2026-12-08,2,2
 mcp:resources/list,2026-12-08,2,2
 mcp:tools/list,2026-12-08,4,3
-port:1433:mssql,2026-12-08,5741,36
-port:2375:docker,2026-12-08,295,25
-port:2375:docker:container create,2026-12-08,4,2
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-08,4,1
-port:2375:docker:image pull,2026-12-08,2,1
-port:3306:mysql,2026-12-08,431,26
-port:5555:adb,2026-12-08,76,18
-port:5555:adb:adb file upload,2026-12-08,1,1
-port:5555:adb:adb shell command,2026-12-08,7,2
-port:5900:vnc,2026-12-08,90605,48
-port:6379:redis,2026-12-08,1570,17
-port:6379:redis:module load,2026-12-08,146,0
-port:9200:elasticsearch,2026-12-08,222,38
+port:1433:mssql,2026-12-08,11482,36
+port:2375:docker,2026-12-08,590,25
+port:2375:docker:container create,2026-12-08,8,2
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-08,8,1
+port:2375:docker:image pull,2026-12-08,4,1
+port:3306:mysql,2026-12-08,862,26
+port:5555:adb,2026-12-08,152,18
+port:5555:adb:adb file upload,2026-12-08,2,1
+port:5555:adb:adb shell command,2026-12-08,14,2
+port:5900:vnc,2026-12-08,181210,48
+port:6379:redis,2026-12-08,3140,17
+port:6379:redis:module load,2026-12-08,292,0
+port:9200:elasticsearch,2026-12-08,444,38
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-08,2,0
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-08,5,1
 probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-08,9,7
@@ -15368,20 +15368,20 @@ mcp:notifications/initialized,2026-12-09,5,4
 mcp:prompts/list,2026-12-09,2,1
 mcp:resources/list,2026-12-09,2,2
 mcp:tools/list,2026-12-09,5,2
-port:1433:mssql,2026-12-09,211,31
-port:2375:docker,2026-12-09,183,30
-port:2375:docker:container create,2026-12-09,1,1
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-09,3,1
-port:2375:docker:image pull,2026-12-09,3,2
-port:3306:mysql,2026-12-09,608,23
-port:5555:adb,2026-12-09,137,24
-port:5555:adb:adb file upload,2026-12-09,1,1
-port:5555:adb:adb shell command,2026-12-09,37,8
-port:5900:vnc,2026-12-09,79763,44
-port:6379:redis,2026-12-09,1334,25
-port:6379:redis:cron write via CONFIG SET,2026-12-09,1,1
-port:6379:redis:module load,2026-12-09,145,0
-port:9200:elasticsearch,2026-12-09,244,38
+port:1433:mssql,2026-12-09,422,31
+port:2375:docker,2026-12-09,366,30
+port:2375:docker:container create,2026-12-09,2,1
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-09,6,1
+port:2375:docker:image pull,2026-12-09,6,2
+port:3306:mysql,2026-12-09,1216,23
+port:5555:adb,2026-12-09,274,24
+port:5555:adb:adb file upload,2026-12-09,2,1
+port:5555:adb:adb shell command,2026-12-09,74,8
+port:5900:vnc,2026-12-09,159526,44
+port:6379:redis,2026-12-09,2668,25
+port:6379:redis:cron write via CONFIG SET,2026-12-09,2,1
+port:6379:redis:module load,2026-12-09,290,0
+port:9200:elasticsearch,2026-12-09,488,38
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-09,8,4
 probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-09,4,3
 probe:ssh:2aec6b44b06bec95d73f66b5d30cb69a,2026-12-09,1,0
@@ -15649,19 +15649,19 @@ mcp:notifications/initialized,2026-12-10,4,2
 mcp:prompts/list,2026-12-10,2,2
 mcp:resources/list,2026-12-10,2,1
 mcp:tools/list,2026-12-10,4,2
-port:1433:mssql,2026-12-10,4881,53
-port:2375:docker,2026-12-10,122,35
-port:2375:docker:container create,2026-12-10,4,1
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-10,1,0
-port:3306:mysql,2026-12-10,511,21
-port:5555:adb,2026-12-10,173,18
-port:5555:adb:adb shell command,2026-12-10,34,4
-port:5900:vnc,2026-12-10,62362,37
-port:6379:redis,2026-12-10,1208,19
-port:6379:redis:lua eval,2026-12-10,3,2
-port:6379:redis:module load,2026-12-10,131,2
-port:6379:redis:rogue master replication,2026-12-10,1,1
-port:9200:elasticsearch,2026-12-10,205,41
+port:1433:mssql,2026-12-10,9762,53
+port:2375:docker,2026-12-10,244,35
+port:2375:docker:container create,2026-12-10,8,1
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-10,2,0
+port:3306:mysql,2026-12-10,1022,21
+port:5555:adb,2026-12-10,346,18
+port:5555:adb:adb shell command,2026-12-10,68,4
+port:5900:vnc,2026-12-10,124724,37
+port:6379:redis,2026-12-10,2416,19
+port:6379:redis:lua eval,2026-12-10,6,2
+port:6379:redis:module load,2026-12-10,262,2
+port:6379:redis:rogue master replication,2026-12-10,2,1
+port:9200:elasticsearch,2026-12-10,410,41
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-10,5,1
 probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-10,29,0
 probe:ssh:52c99fce46b6758a467102ce5bd1c565,2026-12-10,3,3
@@ -16035,19 +16035,19 @@ mcp:notifications/initialized,2026-12-11,4,3
 mcp:prompts/list,2026-12-11,2,2
 mcp:resources/list,2026-12-11,2,1
 mcp:tools/list,2026-12-11,4,3
-port:1433:mssql,2026-12-11,654,61
-port:2375:docker,2026-12-11,104,12
-port:2375:docker:container create,2026-12-11,2,1
-port:2375:docker:exec into container,2026-12-11,3,1
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-11,3,1
-port:3306:mysql,2026-12-11,859,17
-port:5555:adb,2026-12-11,178,21
-port:5555:adb:adb file upload,2026-12-11,1,1
-port:5555:adb:adb shell command,2026-12-11,46,5
-port:5900:vnc,2026-12-11,53711,52
-port:6379:redis,2026-12-11,1151,16
-port:6379:redis:module load,2026-12-11,131,0
-port:9200:elasticsearch,2026-12-11,146,50
+port:1433:mssql,2026-12-11,1308,61
+port:2375:docker,2026-12-11,208,12
+port:2375:docker:container create,2026-12-11,4,1
+port:2375:docker:exec into container,2026-12-11,6,1
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-11,6,1
+port:3306:mysql,2026-12-11,1718,17
+port:5555:adb,2026-12-11,356,21
+port:5555:adb:adb file upload,2026-12-11,2,1
+port:5555:adb:adb shell command,2026-12-11,92,5
+port:5900:vnc,2026-12-11,107422,52
+port:6379:redis,2026-12-11,2302,16
+port:6379:redis:module load,2026-12-11,262,0
+port:9200:elasticsearch,2026-12-11,292,50
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-11,1,1
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-11,2,0
 probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-11,5,4
@@ -16107,97 +16107,157 @@ proxy:socks:none,2026-12-11,21,10
 proxy:socks:raw,2026-12-11,1,1
 proxy:socks:tls,2026-12-11,5,2
 smtp:inbound,2026-12-11,41,8
-auth:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-12,1,0
-auth:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-12,1,0
-auth:ssh:16443846184eafde36765c9bab2f4397,2026-12-12,20,13
-auth:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-12,6,0
-auth:ssh:3356ae6145fa86124298066e281ea2d9,2026-12-12,4,0
-auth:ssh:39810c8bc443678b01c3b856ad168ba9,2026-12-12,1,1
-auth:ssh:713bd9cc935561939c02dad25af2d3de,2026-12-12,3,0
-auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-12,7,0
-auth:ssh:9493e883b076a5bb0b2074343ac8557b,2026-12-12,132,0
-auth:ssh:a289c065bf37397b69226bd770e33124,2026-12-12,1,0
-auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-12,3691,0
+auth:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-12,5,1
+auth:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-12,1129,1
+auth:ssh:16443846184eafde36765c9bab2f4397,2026-12-12,296,27
+auth:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-12,70,0
+auth:ssh:3356ae6145fa86124298066e281ea2d9,2026-12-12,43,0
+auth:ssh:39810c8bc443678b01c3b856ad168ba9,2026-12-12,2,2
+auth:ssh:6372ee6957562199b2fb773b0be1bf34,2026-12-12,1,1
+auth:ssh:713bd9cc935561939c02dad25af2d3de,2026-12-12,20,0
+auth:ssh:742ee33575d0ff88acd63dcc5529bb46,2026-12-12,1,0
+auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-12,40,0
+auth:ssh:9493e883b076a5bb0b2074343ac8557b,2026-12-12,550,0
+auth:ssh:a289c065bf37397b69226bd770e33124,2026-12-12,2,0
+auth:ssh:acaa53e0a7d7ac7d1255103f37901306,2026-12-12,14,1
+auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-12,10548,0
 auth:ssh:f1e5e9d24e5e345e8745613bde22d532,2026-12-12,1,0
-auth:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-12,3,0
+auth:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-12,7,1
+auth:ssh:family-345gs,2026-12-12,7,2
 auth:telnet:unknown,2026-12-12,88,7
 cmd:036bb3fdf0f481b8,2026-12-12,1,0
+cmd:03d2745fe970ac16,2026-12-12,1,1
 cmd:05f774cf208c2824,2026-12-12,3,1
+cmd:08984388db40d093,2026-12-12,1,1
+cmd:0961b465e6f4c9c2,2026-12-12,1,1
 cmd:0c7bbec4807cf07f,2026-12-12,27,1
 cmd:0d5494819759af49,2026-12-12,1,1
 cmd:0d743d3c64040a6b,2026-12-12,1,1
 cmd:0dee644b4205b0f7,2026-12-12,1,1
-cmd:0fa0222d41804456,2026-12-12,6,1
+cmd:0fa0222d41804456,2026-12-12,9,2
 cmd:1782db7222375eb1,2026-12-12,1,1
+cmd:17fbe88a73f05334,2026-12-12,1,1
 cmd:1a4a9ac334232b90,2026-12-12,1,1
 cmd:1c1f6324bcb423b4,2026-12-12,1,1
+cmd:1dd5d6b09fbea635,2026-12-12,1,1
 cmd:20228edcce195299,2026-12-12,5,5
+cmd:21504c0e5e9fb9af,2026-12-12,1,1
 cmd:22e229561c80b8c7,2026-12-12,1,1
 cmd:265a32e2651647bf,2026-12-12,1,1
 cmd:27b99df23a6be778,2026-12-12,1,1
 cmd:295c2317141d27f8,2026-12-12,1,0
 cmd:2a641184172f0c30,2026-12-12,1,1
+cmd:2a705976259e88b7,2026-12-12,1,1
+cmd:2c542cfa469b7682,2026-12-12,1,1
+cmd:323c38b9471f47cf,2026-12-12,1,1
+cmd:35e0fe4dbcb6e329,2026-12-12,1,1
 cmd:36e5a109988accc3,2026-12-12,1,1
 cmd:375a031deb412086,2026-12-12,1,1
 cmd:3c6514c839df0a0b,2026-12-12,1,1
+cmd:3ddf2910ae744cae,2026-12-12,1,1
+cmd:3e130df956d8b57c,2026-12-12,1,1
 cmd:4551cf041fa6f139,2026-12-12,1,1
+cmd:514d59529c6c90e0,2026-12-12,1,1
+cmd:52b3f5140240164d,2026-12-12,1,1
+cmd:542a7478ef715f11,2026-12-12,1,1
+cmd:57024cf6b1b24326,2026-12-12,1,1
 cmd:5729a532368c2e0b,2026-12-12,1,1
 cmd:578b2a54756bc635,2026-12-12,1,1
+cmd:5863b31ce67e69d3,2026-12-12,1,1
+cmd:591b29d189ef59e4,2026-12-12,1,1
 cmd:599cdc437a9cfb4b,2026-12-12,1,1
 cmd:5e14702050e91db5,2026-12-12,1,1
+cmd:5eafd56258eacaa7,2026-12-12,1,1
 cmd:602445b20447825f,2026-12-12,1,1
+cmd:602d6fcccf2e281b,2026-12-12,1,1
 cmd:604c531116d5252f,2026-12-12,1,1
+cmd:6097ba88a86e47ea,2026-12-12,1,1
 cmd:6150290b0c0aa9ff,2026-12-12,1,1
 cmd:61912bcbd56c9b64,2026-12-12,1,0
+cmd:66cffc0cf8f9f94f,2026-12-12,1,1
 cmd:6873a7c3ef7ff4f2,2026-12-12,1,1
 cmd:689b6cad7cd23489,2026-12-12,9,0
 cmd:6af39ccb2e4943a0,2026-12-12,1,1
+cmd:6b5a70c715a45f52,2026-12-12,1,1
+cmd:6cb8ff254decf9fc,2026-12-12,1,1
+cmd:6d3e87914e213545,2026-12-12,1,1
+cmd:6fa4c8ac58e7a1d9,2026-12-12,3,1
 cmd:6fc45b583a6cd35a,2026-12-12,1,1
-cmd:7ab552f01de999cb,2026-12-12,757,1
+cmd:748db4e0a28c13f9,2026-12-12,1,1
+cmd:77804d56312863c3,2026-12-12,1,1
+cmd:77b6085a447fd3c2,2026-12-12,1,1
+cmd:7ab552f01de999cb,2026-12-12,1457,1
+cmd:7f59fc2f98d700a8,2026-12-12,1,1
 cmd:802b44de980a8dfb,2026-12-12,1,1
 cmd:80c80831aac03307,2026-12-12,1,1
+cmd:82aaf017af4fac61,2026-12-12,1,1
 cmd:84f53b5af52ca45f,2026-12-12,398,0
+cmd:85393aee427f9d71,2026-12-12,1,1
 cmd:8709276617614925,2026-12-12,1,1
-cmd:876deb10d4cf5b5c,2026-12-12,43,0
+cmd:876deb10d4cf5b5c,2026-12-12,66,0
 cmd:88cc300f677fd2f4,2026-12-12,5,5
 cmd:88d30a825d1f2c38,2026-12-12,1,1
 cmd:8b5fb88850f0bf22,2026-12-12,1,1
 cmd:8de82dc06a193ecf,2026-12-12,783,0
 cmd:8f2a89cb4c8f303a,2026-12-12,1,1
+cmd:90db4acf4f607303,2026-12-12,1,1
 cmd:93788fe55244b388,2026-12-12,2,2
 cmd:949553926826544b,2026-12-12,1,1
 cmd:94c23f732c2416c6,2026-12-12,1,1
+cmd:9772645b5cafc1a0,2026-12-12,1,1
 cmd:983e13aec40accb3,2026-12-12,1,1
 cmd:9b9db544717e9aa2,2026-12-12,1,1
 cmd:9df1bbc575e0ddce,2026-12-12,1,1
+cmd:a298e92eb904d9fa,2026-12-12,1,1
 cmd:a96986df849df5a4,2026-12-12,1,1
 cmd:b094c4410ce2e0e7,2026-12-12,1,1
 cmd:b2e389430fd87f76,2026-12-12,2,0
+cmd:b64f363d9c48063f,2026-12-12,1,1
 cmd:b767f88b10916a7e,2026-12-12,1,1
+cmd:b81bb9f01ef59bff,2026-12-12,1,1
 cmd:b8f2b7ca6e516be7,2026-12-12,1,1
+cmd:ba02cbdd7c366ae6,2026-12-12,1,1
 cmd:bb1938ed67e454c0,2026-12-12,1,1
 cmd:bf5b56a84427c3a4,2026-12-12,1,1
 cmd:c0610fc7b8510fc4,2026-12-12,1,1
+cmd:c11d9cd5b754c47d,2026-12-12,1,1
 cmd:c2b495e09a9245d1,2026-12-12,1,1
+cmd:c32ebcf5e4b5a4aa,2026-12-12,1,1
+cmd:c680cf7b906368a6,2026-12-12,1,1
+cmd:c6879f0298e65be6,2026-12-12,1,1
+cmd:c84f0e2b45ef3663,2026-12-12,1,1
 cmd:c853243aa54e50f1,2026-12-12,1,1
 cmd:c8acdbc22ce463a2,2026-12-12,1,1
+cmd:ca5df783abb3cf25,2026-12-12,1,1
 cmd:d3b71e4b736b77a9,2026-12-12,1,1
 cmd:d3caac65715fba3d,2026-12-12,1,1
+cmd:d649921dae65d071,2026-12-12,1,1
+cmd:d7d2e697475e11c6,2026-12-12,1,1
+cmd:d8936c8823c42fc8,2026-12-12,1,1
 cmd:d9c204ab72ee3ccd,2026-12-12,1,1
+cmd:db2d432c6bc0399f,2026-12-12,1,1
 cmd:e0ef444152726c09,2026-12-12,1,1
 cmd:e15196e8eb77666a,2026-12-12,1,1
+cmd:e81c1902678542e6,2026-12-12,1,1
+cmd:e89b3142ddbed0c0,2026-12-12,1,1
+cmd:e9592e51a8264d91,2026-12-12,1,1
 cmd:e97166b54500da3a,2026-12-12,2,2
+cmd:e9a40bea1aedfbcb,2026-12-12,1,0
 cmd:ec72597c81fa537b,2026-12-12,1,1
 cmd:ed7cfce543c260a7,2026-12-12,3,1
 cmd:ee6d0fa3307e031f,2026-12-12,1,1
 cmd:f17c4570367ed804,2026-12-12,1,1
 cmd:f20073be3519b654,2026-12-12,1,0
+cmd:f2c617d8df64d749,2026-12-12,1,0
 cmd:f5183da4cbb84f9b,2026-12-12,1,1
 cmd:f65958d05d2b4911,2026-12-12,1,1
 cmd:f6f36592efc76b9c,2026-12-12,1,1
 cmd:f78981952f053ad3,2026-12-12,1,1
 cmd:f797144e266d8fb4,2026-12-12,1,1
+cmd:f7a0528ba43ed74f,2026-12-12,1,1
+cmd:f7b19a26f40830a0,2026-12-12,1,1
 cmd:f9b9a72a5b7b2a02,2026-12-12,1,1
+cmd:fd8ef5e7124ec106,2026-12-12,1,1
 cmd:feb9145b0e42d0a8,2026-12-12,1,1
 http:backup-hunt,2026-12-12,40,1
 http:container-api,2026-12-12,7,4
@@ -16215,31 +16275,59 @@ mcp:notifications/initialized,2026-12-12,6,1
 mcp:prompts/list,2026-12-12,2,1
 mcp:resources/list,2026-12-12,2,0
 mcp:tools/list,2026-12-12,6,1
-port:1433:mssql,2026-12-12,649,55
-port:2375:docker,2026-12-12,145,11
-port:2375:docker:container create,2026-12-12,1,1
-port:2375:docker:host-escape container (/ mount or privileged),2026-12-12,1,0
-port:3306:mysql,2026-12-12,117,20
-port:5555:adb,2026-12-12,113,14
-port:5555:adb:adb file upload,2026-12-12,1,1
-port:5555:adb:adb shell command,2026-12-12,12,2
-port:5900:vnc,2026-12-12,40231,26
-port:6379:redis,2026-12-12,888,9
-port:6379:redis:module load,2026-12-12,100,0
-port:9200:elasticsearch,2026-12-12,136,16
-probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-12,1,1
-probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-12,2,1
-probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-12,7,0
-probe:ssh:7216c7c473918b4f83d1139b3c70dbf9,2026-12-12,1,1
+port:1433:mssql,2026-12-12,1522,75
+port:2375:docker,2026-12-12,315,11
+port:2375:docker:container create,2026-12-12,2,1
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-12,2,0
+port:3306:mysql,2026-12-12,269,22
+port:5555:adb,2026-12-12,253,19
+port:5555:adb:adb file upload,2026-12-12,2,1
+port:5555:adb:adb shell command,2026-12-12,29,2
+port:5900:vnc,2026-12-12,98106,38
+port:6379:redis,2026-12-12,2153,11
+port:6379:redis:module load,2026-12-12,244,0
+port:9200:elasticsearch,2026-12-12,330,24
+probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-12,4,1
+probe:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-12,1,0
+probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-12,6,2
+probe:ssh:2aec6b44b06bec95d73f66b5d30cb69a,2026-12-12,1,1
+probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-12,18,0
+probe:ssh:3c0eaacec19ba322a90a5541dac09a06,2026-12-12,1,0
+probe:ssh:52c99fce46b6758a467102ce5bd1c565,2026-12-12,4,2
+probe:ssh:6ce0e6343a9c1486be78e4dc7184ca86,2026-12-12,5,1
+probe:ssh:7216c7c473918b4f83d1139b3c70dbf9,2026-12-12,2,2
+probe:ssh:9052c4ab4164c78256e71143dcfc7eac,2026-12-12,1,1
+probe:ssh:9493e883b076a5bb0b2074343ac8557b,2026-12-12,1,1
+probe:ssh:CONNECT api.ipinfo.io:443 HTTP/1,2026-12-12,2,0
+probe:ssh:CONNECT icanhazip.com:443 HTTP/1,2026-12-12,5,1
+probe:ssh:GET / HTTP/1.1,2026-12-12,3,1
+probe:ssh:MGLNDD_<sensor-ip>_22,2026-12-12,2,1
+probe:ssh:MGLNDD_<sensor-ip>_2222,2026-12-12,1,1
+probe:ssh:SSH-1.5-Nmap-SSH1-Hostkey,2026-12-12,1,0
 probe:ssh:SSH-1.5-Server,2026-12-12,1,1
+probe:ssh:SSH-2.0-Fingerprintx-SSH2,2026-12-12,1,1
+probe:ssh:SSH-2.0-Go,2026-12-12,1,1
 probe:ssh:SSH-2.0-libssh2_1.11.1,2026-12-12,1,0
-probe:ssh:SSH-2.0-libssh_0.11.1,2026-12-12,1,1
-probe:ssh:SSH-2.0-libssh_0.9.6,2026-12-12,1,0
-probe:ssh:\x16\x03\x01\x00{\x01\x00\x00w\x,2026-12-12,1,1
-probe:ssh:dd9bcf093c355da7000132131cb36fd0,2026-12-12,1,1
-probe:ssh:e54ef3ec27fe1fea7ab64d3fa05359fd,2026-12-12,1,1
+probe:ssh:SSH-2.0-libssh_0.11.1,2026-12-12,3,2
+probe:ssh:SSH-2.0-libssh_0.9.6,2026-12-12,7,0
+probe:ssh:\x16\x03\x01\x00\xca\x01\x00\x00,2026-12-12,1,1
+probe:ssh:\x16\x03\x01\x00\xfc\x01\x00\x00,2026-12-12,1,1
+probe:ssh:\x16\x03\x01\x00{\x01\x00\x00w\x,2026-12-12,2,1
+probe:ssh:\x16\x03\x01\x05\xc6\x01\x00\x05,2026-12-12,1,1
+probe:ssh:a20aced7c9824fd804f59e68dd801ad3,2026-12-12,2,1
+probe:ssh:a704be057881f0b1d623cd263e477a8b,2026-12-12,3,0
+probe:ssh:b7ecb387a4d7bed8e546b94f9b40877a,2026-12-12,1,1
+probe:ssh:b893695067f94c8d2ed92025b192c636,2026-12-12,1,1
+probe:ssh:bc9e7273cde22b1209d6673b5fd10bd5,2026-12-12,1,0
+probe:ssh:d6729b7f24428169e981ad4840063ca5,2026-12-12,1,1
+probe:ssh:dd9bcf093c355da7000132131cb36fd0,2026-12-12,4,2
+probe:ssh:e37f354a101aff5871ba233aa82b84ec,2026-12-12,1,0
+probe:ssh:e54ef3ec27fe1fea7ab64d3fa05359fd,2026-12-12,3,1
+probe:ssh:e788c657d1a22971d5026526ffd2e918,2026-12-12,9,1
 probe:ssh:f1ced880c916fa8341efb399bfae7d6e,2026-12-12,1,1
-probe:ssh:none,2026-12-12,768,13
+probe:ssh:f25b2be37ce355c4c168981965c843bf,2026-12-12,1,1
+probe:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-12,2,2
+probe:ssh:none,2026-12-12,10732,71
 probe:telnet:none,2026-12-12,231,31
 proxy:check,2026-12-12,1719,0
 proxy:cowrie:dns,2026-12-12,4382,0
@@ -16254,112 +16342,291 @@ proxy:socks:none,2026-12-12,8,3
 proxy:socks:tls,2026-12-12,6,2
 smtp:inbound,2026-12-12,28,5
 auth:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-13,2,0
-auth:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-13,2,1
-auth:ssh:16443846184eafde36765c9bab2f4397,2026-12-13,5,4
-auth:ssh:3356ae6145fa86124298066e281ea2d9,2026-12-13,3,0
+auth:ssh:0a07365cc01fa9fc82608ba4019af499,2026-12-13,3,1
+auth:ssh:16443846184eafde36765c9bab2f4397,2026-12-13,16,13
+auth:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-13,5,0
+auth:ssh:3356ae6145fa86124298066e281ea2d9,2026-12-13,9,0
 auth:ssh:39810c8bc443678b01c3b856ad168ba9,2026-12-13,1,1
 auth:ssh:44ac1859818d6cacfb48ec9cb230b3f0,2026-12-13,1,0
 auth:ssh:742ee33575d0ff88acd63dcc5529bb46,2026-12-13,1,1
-auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-13,1,0
-auth:ssh:9493e883b076a5bb0b2074343ac8557b,2026-12-13,52,0
-auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-13,431,0
-auth:telnet:unknown,2026-12-13,64,7
-cmd:05f774cf208c2824,2026-12-13,3,3
+auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-13,5,0
+auth:ssh:9493e883b076a5bb0b2074343ac8557b,2026-12-13,174,0
+auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-13,1265,0
+auth:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-13,2,2
+auth:ssh:family-345gs,2026-12-13,1,1
+auth:ssh:unknown,2026-12-13,1,1
+auth:telnet:unknown,2026-12-13,129,10
+cmd:01765a0673935f73,2026-12-13,1,1
+cmd:0364c768bd04021f,2026-12-13,1,1
+cmd:0388af82d653947b,2026-12-13,1,1
+cmd:05f774cf208c2824,2026-12-13,7,6
 cmd:09a9beccf81e118d,2026-12-13,1,1
 cmd:09f2be71451b9a50,2026-12-13,1,1
 cmd:0c7bbec4807cf07f,2026-12-13,37,1
-cmd:0fa0222d41804456,2026-12-13,1,0
+cmd:0cadda0310d173d1,2026-12-13,1,1
+cmd:0eea9ca9f3fbc418,2026-12-13,4,0
+cmd:0f097eb836806a8e,2026-12-13,1,1
+cmd:0fa0222d41804456,2026-12-13,2,1
 cmd:0fa07bae0f6de505,2026-12-13,1,1
+cmd:10c1c995330db7fb,2026-12-13,1,1
 cmd:115b4daba3fc16bb,2026-12-13,1,1
+cmd:15d0fb22e7c66ec6,2026-12-13,1,1
 cmd:16ee76b7a7d8a428,2026-12-13,1,1
+cmd:187d308771d04d3b,2026-12-13,1,1
+cmd:1b8ec1f1d3acbf98,2026-12-13,1,1
+cmd:1d496bdc2be6a9e6,2026-12-13,1,1
+cmd:201466c534a9d8d6,2026-12-13,1,1
+cmd:20228edcce195299,2026-12-13,4,4
 cmd:29d220bfe4f6eadb,2026-12-13,1,1
+cmd:2aba39dcc39ca7db,2026-12-13,1,1
+cmd:2db2932f8a97394e,2026-12-13,1,1
 cmd:3044beb31ec997e5,2026-12-13,1,1
 cmd:38860d710479fafd,2026-12-13,1,1
 cmd:3925dfd9cba7bf62,2026-12-13,1,1
+cmd:3950bf327c0d8ddc,2026-12-13,1,1
+cmd:3ab90f06b9a077b3,2026-12-13,1,1
 cmd:3aef6555c6d38218,2026-12-13,1,1
 cmd:40fb491a969ba486,2026-12-13,1,1
+cmd:4186a67cfe91f52f,2026-12-13,1,1
 cmd:45dd4eda4c0411c3,2026-12-13,1,1
 cmd:466415943aa1be1d,2026-12-13,1,1
 cmd:4aca22c39a987e15,2026-12-13,1,0
 cmd:50ba6ab934899862,2026-12-13,1,1
 cmd:51387e2fe8750000,2026-12-13,1,1
+cmd:53dd3c59e31b3ca7,2026-12-13,1,1
+cmd:53ef1ef48b6847ca,2026-12-13,1,1
 cmd:5430c2760b6743a2,2026-12-13,1,1
 cmd:550ff625a7bbc9ae,2026-12-13,1,1
 cmd:5852f489fa936cf8,2026-12-13,1,1
 cmd:5900ed2298f8e0bc,2026-12-13,1,1
 cmd:5ab2a2c71d638e5f,2026-12-13,1,1
+cmd:5c98c67ca4f16278,2026-12-13,1,1
+cmd:61912bcbd56c9b64,2026-12-13,2,0
+cmd:6613a3ee0c09b7ed,2026-12-13,1,1
+cmd:663d6789bf3ba4e2,2026-12-13,1,1
 cmd:696526caf2e6a427,2026-12-13,1,1
+cmd:6e0c35c9b4ec9378,2026-12-13,1,1
 cmd:6f5440038adfa1c3,2026-12-13,1,1
+cmd:6fa4c8ac58e7a1d9,2026-12-13,2,1
+cmd:7092909904371c78,2026-12-13,1,1
 cmd:711138397dbf19de,2026-12-13,1,1
+cmd:71c9725a068d7f1b,2026-12-13,1,1
+cmd:7344577e7d935845,2026-12-13,1,1
+cmd:7516dde7a7d57a2f,2026-12-13,1,1
 cmd:77115d018568120e,2026-12-13,1,1
-cmd:7ab552f01de999cb,2026-12-13,400,1
+cmd:7a33d60604c03c95,2026-12-13,1,1
+cmd:7ab552f01de999cb,2026-12-13,769,1
+cmd:7f3557fe61bdd653,2026-12-13,2,1
+cmd:7f5374761d70f0af,2026-12-13,1,1
 cmd:80ac399d43a31a82,2026-12-13,1,1
-cmd:84f53b5af52ca45f,2026-12-13,162,0
+cmd:817545f3bca5d0bd,2026-12-13,1,1
+cmd:84f53b5af52ca45f,2026-12-13,507,0
 cmd:87678149b2e6f238,2026-12-13,1,1
-cmd:876deb10d4cf5b5c,2026-12-13,43,0
+cmd:876deb10d4cf5b5c,2026-12-13,52,0
 cmd:88cc300f677fd2f4,2026-12-13,1,1
 cmd:8c3945c0c8023e57,2026-12-13,1,1
+cmd:8de20928e9c8f183,2026-12-13,1,1
+cmd:8e545562069ddba8,2026-12-13,1,1
 cmd:9058b58f9e926b41,2026-12-13,1,1
 cmd:90a74285cc3b437b,2026-12-13,1,1
 cmd:93788fe55244b388,2026-12-13,1,1
+cmd:952ac526197beee5,2026-12-13,1,1
 cmd:9cb352fe6acfb4f1,2026-12-13,1,1
 cmd:a1f82f88dc0ae10b,2026-12-13,1,1
+cmd:a72d5a0648de2b30,2026-12-13,1,1
 cmd:a8510ce7e8315643,2026-12-13,1,1
 cmd:ac04de1cac52453b,2026-12-13,1,1
+cmd:ae35f33ab74ed04c,2026-12-13,1,1
+cmd:ae8ab13a4dda5f93,2026-12-13,1,1
+cmd:b1287cc89abf625a,2026-12-13,1,1
+cmd:b2c23cc79db1cce0,2026-12-13,1,1
 cmd:b40b630472d60bec,2026-12-13,1,1
 cmd:b756b6bfbf3f97e4,2026-12-13,1,1
+cmd:b9d449e9506e7266,2026-12-13,1,1
+cmd:b9f6ed5318a674c7,2026-12-13,1,1
 cmd:ba5e6187c362e148,2026-12-13,1,1
+cmd:bb6691951c3159e8,2026-12-13,1,1
 cmd:bf84e3b44cf9ca16,2026-12-13,1,1
+cmd:c0cc6be509ad5188,2026-12-13,1,1
 cmd:c9d0ab08b5aa1e23,2026-12-13,1,1
+cmd:cc95acc854068c50,2026-12-13,1,1
+cmd:cdeea28a0da7d13d,2026-12-13,1,1
+cmd:d271d5aba48ca6fd,2026-12-13,1,1
 cmd:d295d0adbca3ea18,2026-12-13,1,1
+cmd:d386a4edb3e3e891,2026-12-13,1,1
 cmd:d4e73968af4c22a7,2026-12-13,1,1
+cmd:d789acbe489ec8c5,2026-12-13,1,1
+cmd:d829761c76982b62,2026-12-13,1,1
+cmd:da388376aa2f6705,2026-12-13,1,1
+cmd:dd665722b58cb230,2026-12-13,1,1
 cmd:ddc9589975a0e7bb,2026-12-13,1,1
+cmd:e1c4e196c4acf1d1,2026-12-13,1,1
 cmd:e3b0c44298fc1c14,2026-12-13,1,1
 cmd:e4e98543fa6f93be,2026-12-13,1,1
 cmd:e80c0021d7ceb545,2026-12-13,1,1
-cmd:ed7cfce543c260a7,2026-12-13,3,3
+cmd:e962f61650fce303,2026-12-13,1,1
+cmd:e97166b54500da3a,2026-12-13,1,0
+cmd:eb64937074354e3c,2026-12-13,1,1
+cmd:ed7cfce543c260a7,2026-12-13,7,6
+cmd:ed9befc3d4784bb3,2026-12-13,1,0
 cmd:ef59deb65d799221,2026-12-13,1,1
-cmd:f2c617d8df64d749,2026-12-13,1,1
+cmd:f2c617d8df64d749,2026-12-13,3,2
+cmd:f4bce8d36593df51,2026-12-13,1,1
+cmd:f692427b2a2a9195,2026-12-13,1,1
 cmd:f9dce6a82ead03df,2026-12-13,1,1
-http:backup-hunt,2026-12-13,1,0
-http:container-api,2026-12-13,2,2
-http:debug-pages,2026-12-13,8,2
-http:exchange,2026-12-13,1,0
-http:geoserver,2026-12-13,1,0
-http:iot-rce,2026-12-13,15,8
-http:secrets-harvest,2026-12-13,67,4
-http:wordpress,2026-12-13,3,2
-port:1433:mssql,2026-12-13,229,19
-port:2375:docker,2026-12-13,17,10
-port:3306:mysql,2026-12-13,31,7
-port:5555:adb,2026-12-13,137,7
-port:5555:adb:adb shell command,2026-12-13,3,2
-port:5900:vnc,2026-12-13,18085,9
-port:6379:redis,2026-12-13,385,7
-port:6379:redis:module load,2026-12-13,45,0
-port:9200:elasticsearch,2026-12-13,218,16
+cmd:fd11b89983891181,2026-12-13,1,1
+cmd:fd8e42e157fed9b2,2026-12-13,1,1
+cmd:ff24282492307c22,2026-12-13,1,1
+http:backup-hunt,2026-12-13,3,0
+http:container-api,2026-12-13,7,2
+http:debug-pages,2026-12-13,29,3
+http:exchange,2026-12-13,103,2
+http:geoserver,2026-12-13,2,0
+http:iot-rce,2026-12-13,34,19
+http:secrets-harvest,2026-12-13,119,6
+http:wordpress,2026-12-13,12,3
+mcp:<GET>,2026-12-13,6,2
+mcp:<connect>,2026-12-13,1,0
+mcp:initialize,2026-12-13,8,2
+mcp:notifications/initialized,2026-12-13,4,2
+mcp:prompts/list,2026-12-13,2,1
+mcp:resources/list,2026-12-13,2,2
+mcp:tools/list,2026-12-13,4,2
+port:1433:mssql,2026-12-13,1107,68
+port:2375:docker,2026-12-13,300,53
+port:2375:docker:exec into container,2026-12-13,4,1
+port:2375:docker:host-escape container (/ mount or privileged),2026-12-13,4,1
+port:2375:docker:image pull,2026-12-13,2,1
+port:3306:mysql,2026-12-13,157,22
+port:5555:adb,2026-12-13,719,23
+port:5555:adb:adb shell command,2026-12-13,76,7
+port:5900:vnc,2026-12-13,85246,32
+port:6379:redis,2026-12-13,2223,25
+port:6379:redis:module load,2026-12-13,229,0
+port:9200:elasticsearch,2026-12-13,627,38
 probe:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-13,1,1
 probe:ssh:084386fa7ae5039bcf6f07298a05a227,2026-12-13,2,1
-probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-13,2,1
-probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-13,1,0
+probe:ssh:16443846184eafde36765c9bab2f4397,2026-12-13,3,1
+probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-13,6,0
 probe:ssh:3c0eaacec19ba322a90a5541dac09a06,2026-12-13,1,0
-probe:ssh:CONNECT icanhazip.com:443 HTTP/1,2026-12-13,1,0
+probe:ssh:6ce0e6343a9c1486be78e4dc7184ca86,2026-12-13,2,1
+probe:ssh:CONNECT icanhazip.com:443 HTTP/1,2026-12-13,2,0
+probe:ssh:MGLNDD_<sensor-ip>_22,2026-12-13,1,1
 probe:ssh:SSH-1.5-Nmap-SSH1-Hostkey,2026-12-13,1,0
 probe:ssh:SSH-2.0-Go,2026-12-13,1,1
 probe:ssh:SSH-2.0-libssh_0.11.1,2026-12-13,2,0
+probe:ssh:SSH-2.0-libssh_0.9.6,2026-12-13,3,1
 probe:ssh:\x16\x03\x01\x00{\x01\x00\x00w\x,2026-12-13,1,1
-probe:ssh:e1d88fdd485f9c710074daa1fcce80a6,2026-12-13,10,1
+probe:ssh:e1d88fdd485f9c710074daa1fcce80a6,2026-12-13,51,1
 probe:ssh:e788c657d1a22971d5026526ffd2e918,2026-12-13,4,0
 probe:ssh:ec9ea89c70f5fc71cf61061bff5e4740,2026-12-13,1,1
-probe:ssh:none,2026-12-13,13,4
-probe:telnet:none,2026-12-13,143,21
-proxy:check,2026-12-13,410,1
-proxy:cowrie:dns,2026-12-13,1201,0
-proxy:cowrie:http,2026-12-13,401,1
-proxy:cowrie:raw,2026-12-13,315,0
-proxy:cowrie:tls,2026-12-13,10097,0
-proxy:httpproxy:none,2026-12-13,9,3
-proxy:httpproxy:tls,2026-12-13,4,2
-proxy:scan,2026-12-13,14,4
-proxy:smtp,2026-12-13,159,0
-smtp:inbound,2026-12-13,15,5
+probe:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-13,1,1
+probe:ssh:none,2026-12-13,46,20
+probe:telnet:none,2026-12-13,290,42
+proxy:check,2026-12-13,1327,1
+proxy:cowrie:dns,2026-12-13,3808,0
+proxy:cowrie:http,2026-12-13,1200,1
+proxy:cowrie:raw,2026-12-13,1024,0
+proxy:cowrie:tls,2026-12-13,20055,0
+proxy:httpproxy:http,2026-12-13,1,1
+proxy:httpproxy:none,2026-12-13,11,4
+proxy:httpproxy:tls,2026-12-13,94,4
+proxy:scan,2026-12-13,20,5
+proxy:smtp,2026-12-13,11545,0
+proxy:socks:http,2026-12-13,13,8
+proxy:socks:none,2026-12-13,8,5
+proxy:socks:raw,2026-12-13,1,1
+proxy:socks:tls,2026-12-13,10,9
+smtp:inbound,2026-12-13,44,13
+auth:ssh:03a80b21afa810682a776a7d42e5e6fb,2026-12-14,2,0
+auth:ssh:14b2ddda386a4d1006108ccd231b42fc,2026-12-14,1,0
+auth:ssh:16443846184eafde36765c9bab2f4397,2026-12-14,8,5
+auth:ssh:1b8acd46a07d2dc9854db9ec4044c45c,2026-12-14,1,1
+auth:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-14,1,0
+auth:ssh:39810c8bc443678b01c3b856ad168ba9,2026-12-14,1,1
+auth:ssh:7d01d047ace68f3151ea773e1e0d4838,2026-12-14,1,0
+auth:ssh:8e7ec3114b75db9ac61114b7b04de14a,2026-12-14,3,3
+auth:ssh:9493e883b076a5bb0b2074343ac8557b,2026-12-14,61,0
+auth:ssh:b714b2c1d0e1239c988bdf7d37ade2a5,2026-12-14,490,0
+auth:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-14,6,1
+auth:ssh:family-345gs,2026-12-14,2,0
+auth:telnet:unknown,2026-12-14,37,4
+cmd:011ecf54e695bee6,2026-12-14,1,1
+cmd:036bb3fdf0f481b8,2026-12-14,3,0
+cmd:05f774cf208c2824,2026-12-14,1,1
+cmd:0c7bbec4807cf07f,2026-12-14,34,1
+cmd:0fa0222d41804456,2026-12-14,3,1
+cmd:1bb8b9cf0a47908c,2026-12-14,1,1
+cmd:48f7dadbf9fa16d7,2026-12-14,1,1
+cmd:51f1dd43469a7a9b,2026-12-14,1,1
+cmd:59a0c453e83f95ef,2026-12-14,1,1
+cmd:5efaacc564df73bd,2026-12-14,1,1
+cmd:61912bcbd56c9b64,2026-12-14,3,0
+cmd:71229be2e5e85dfa,2026-12-14,1,1
+cmd:81f9947f0ad3a669,2026-12-14,1,1
+cmd:84f53b5af52ca45f,2026-12-14,207,0
+cmd:876deb10d4cf5b5c,2026-12-14,3,0
+cmd:89731959bfe31b57,2026-12-14,1,1
+cmd:93788fe55244b388,2026-12-14,1,1
+cmd:99317eb44c64adc8,2026-12-14,1,1
+cmd:9dd3c482ade392b8,2026-12-14,1,1
+cmd:a4a9b8471a4cb5a6,2026-12-14,1,1
+cmd:b5e4cef36eb9969d,2026-12-14,1,1
+cmd:b90a50747421b7dc,2026-12-14,1,1
+cmd:c53f08724ed23e8e,2026-12-14,1,1
+cmd:db4557c5ef31238f,2026-12-14,1,1
+cmd:e8ba6b8712d2c534,2026-12-14,8,1
+cmd:ed7cfce543c260a7,2026-12-14,1,1
+cmd:f5e49841f2395a50,2026-12-14,1,1
+http:ai-tool-creds,2026-12-14,3,2
+http:backup-hunt,2026-12-14,7,3
+http:container-api,2026-12-14,2,2
+http:debug-pages,2026-12-14,16,4
+http:exchange,2026-12-14,52,4
+http:geoserver,2026-12-14,2,0
+http:iot-rce,2026-12-14,9,8
+http:secrets-harvest,2026-12-14,142,7
+http:wordpress,2026-12-14,21,3
+mcp:<GET>,2026-12-14,3,0
+mcp:initialize,2026-12-14,3,0
+mcp:notifications/initialized,2026-12-14,1,1
+mcp:prompts/list,2026-12-14,1,1
+mcp:resources/list,2026-12-14,1,1
+mcp:tools/list,2026-12-14,1,1
+port:1433:mssql,2026-12-14,308,32
+port:2375:docker,2026-12-14,105,19
+port:2375:docker:container create,2026-12-14,1,0
+port:3306:mysql,2026-12-14,117,7
+port:5555:adb,2026-12-14,91,4
+port:5555:adb:adb shell command,2026-12-14,4,0
+port:5900:vnc,2026-12-14,18797,12
+port:6379:redis,2026-12-14,478,8
+port:6379:redis:module load,2026-12-14,52,0
+port:9200:elasticsearch,2026-12-14,113,20
+probe:ssh:2ec37a7cc8daf20b10e1ad6221061ca5,2026-12-14,2,0
+probe:ssh:7216c7c473918b4f83d1139b3c70dbf9,2026-12-14,1,1
+probe:ssh:9052c4ab4164c78256e71143dcfc7eac,2026-12-14,1,1
+probe:ssh:GET / HTTP/1.1,2026-12-14,1,1
+probe:ssh:SSH-1.5-Nmap-SSH1-Hostkey,2026-12-14,1,1
+probe:ssh:SSH-2.0-Go,2026-12-14,1,1
+probe:ssh:SSH-2.0-libssh_0.11.1,2026-12-14,1,1
+probe:ssh:b7ecb387a4d7bed8e546b94f9b40877a,2026-12-14,1,1
+probe:ssh:bc3aee897af7d3feb9fc37b89c7d15c9,2026-12-14,1,0
+probe:ssh:dd9bcf093c355da7000132131cb36fd0,2026-12-14,1,0
+probe:ssh:e788c657d1a22971d5026526ffd2e918,2026-12-14,2,1
+probe:ssh:f555226df1963d1d3c09daf865abdc9a,2026-12-14,1,1
+probe:ssh:none,2026-12-14,26,7
+probe:telnet:none,2026-12-14,145,20
+proxy:check,2026-12-14,542,0
+proxy:cowrie:dns,2026-12-14,1708,0
+proxy:cowrie:http,2026-12-14,503,0
+proxy:cowrie:raw,2026-12-14,505,0
+proxy:cowrie:tls,2026-12-14,13087,0
+proxy:httpproxy:none,2026-12-14,8,1
+proxy:scan,2026-12-14,6,3
+proxy:smtp,2026-12-14,196,0
+proxy:socks:http,2026-12-14,1,1
+proxy:socks:none,2026-12-14,21,4
+proxy:socks:raw,2026-12-14,2,1
+proxy:socks:tls,2026-12-14,2,2
+smtp:inbound,2026-12-14,16,7
